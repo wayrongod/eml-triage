@@ -1,0 +1,26 @@
+Return-Path: <billing@secure-payments-example.com>
+Delivered-To: user@example.local
+Received: from unknown (HELO mail.secure-payments-example.com) (198.51.100.23)
+    by mx.example.local with SMTP; Thu, 17 Dec 2026 09:14:22 +0000
+From: "Microsoft Account Team" <support@microsoft-example.com>
+Reply-To: "Support" <helpdesk@secure-payments-example.com>
+To: user@example.local
+Subject: Urgent: verify your account immediately
+Date: Thu, 17 Dec 2026 09:14:10 +0000
+Message-ID: <20261217091410.12345@mail.secure-payments-example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+Authentication-Results: mx.example.local; spf=fail smtp.mailfrom=secure-payments-example.com; dkim=none; dmarc=fail action=reject header.from=microsoft-example.com
+
+Hello,
+
+We detected unusual activity and your account will be suspended.
+You need to verify your account immediately.
+
+Please confirm your password and login here:
+http://198.51.100.23/login/verify
+
+If you do not do this now, access will be blocked.
+
+Security Team
